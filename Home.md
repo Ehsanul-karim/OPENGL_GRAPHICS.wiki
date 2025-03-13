@@ -4,13 +4,15 @@
 
 ##  &#x2B50; Solo Project 
 
-***
+<div align="center">
 
 |<img src="https://avatars.githubusercontent.com/u/60375625?v=4" height="450px">|
 |-----------|
 | Ehsanul Karim  |
 | Roll: 1907039 |
 | Github Profile: [Ehsan](https://github.com/Ehsanul-karim) |
+
+</div>
 
 ##  &#x2B50; Project Overview
 
