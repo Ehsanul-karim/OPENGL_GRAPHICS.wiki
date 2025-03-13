@@ -1,4 +1,4 @@
-# Welcome to the 3D Model City project built with modern OpenGL 3.3 wiki!
+# Welcome to the 3D Model City Wiki!
 ***
 **Explore the intricacies of the immersive and dynamic '3D Model City' project, developed using modern OpenGL 3.3. I've included for you all the technical details and implementation insights here.**
 
