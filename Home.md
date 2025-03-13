@@ -63,9 +63,9 @@ The 3D Model City is a groundbreaking simulation that showcases the power of mod
 
 ## &#x2B50; Pages
 
-[Project Demonstration]()
-[Video Demonstration]()
-[Implementation Details]()
+* [Project Demonstration](https://github.com/)
+* [Video Demonstration](https://github.com/)
+* [Implementation Details](https://github.com/)
 
 ## &#x2B50; Conclusion and Future Work
 
@@ -80,7 +80,10 @@ The 3D Model City project successfully integrates dynamic object modeling, light
 Thank you for exploring my project! I'm proud of what I have achieved and appreciate the guidance from my mentors throughout this journey.
 
 ## &#x2B50; References
+* [Getting Started By](https://www.youtube.com/watch?v=tgu1F8aT-iM&ab_channel=AbrarHasan)
+* [OGLDEV](https://www.youtube.com/playlist?list=PLA0dXqQjCx0S04ntJKUftl6OaOgsiwHjA)
 * [3D object downloaded from](https://poly.pizza/)
+
 
 ## &#x2B50; Honorable Mention
 | Dr. Sk. Md. Masudul Ahsan | Md. Badiuzzaman Shuvo |
