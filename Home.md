@@ -60,6 +60,7 @@ The 3D Model City project successfully integrates dynamic object modeling, light
 Thank you for exploring my project! I'm proud of what I have achieved and appreciate the guidance from my mentors throughout this journey.
 
 ## &#x2B50; References
+
 * [Abrar Bhai Introduction to OpenGL for beginners](https://www.youtube.com/watch?v=tgu1F8aT-iM&ab_channel=AbrarHasan)
 * [OGLDEV](https://www.youtube.com/playlist?list=PLA0dXqQjCx0S04ntJKUftl6OaOgsiwHjA)
 * [3D object downloaded from poly.pizza](https://poly.pizza/)
