@@ -44,7 +44,7 @@ The 3D Model City is a groundbreaking simulation that showcases the power of mod
 ## &#x2B50; Pages
 
 * [Project Demonstration](https://github.com/Ehsanul-karim/OPENGL_GRAPHICS/wiki/Project-Demonstration)
-* [Video Demonstration](https://github.com/)
+* [Video Demonstration](https://github.com/Ehsanul-karim/OPENGL_GRAPHICS/wiki/Video-Demonstration)
 * [Implementation Details](https://github.com/)
 
 ## &#x2B50; Conclusion and Future Work
