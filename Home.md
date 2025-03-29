@@ -35,26 +35,6 @@ The 3D Model City is a groundbreaking simulation that showcases the power of mod
 1. **User Interactions:** Dynamic controls to move vehicles, pedestrians, and camera angles.
 1. **External Blender Models:** Imported realistic 3D assets such as a helicopter and detailed environment elements.
 
-##  &#x2B50; User Interactions & Controls
-
-* **Camera Navigation:** `W`, `A`, `S`, `D` for movement.
-
-* **Vehicle Control:** `Num8` (to move forward), `Num2` (to move backward) to move cars.
-
-* **Pedestrian Movement:** `Up/Down Arrow` keys.
-
-* **Window Animation:** `Comma (,)` to open/close house windows.
-
-* **Lighting Control:** 
- - `Num1` to `Num4` for point lights.
- - `E`, `Comma`, `Num8` for spotlights.
- - `Q` for toggling directional light (sunlight effect).
-
-* **Shader Effects:**
- - `F`, `G` to toggle light shader effects.
- - `K`, `L` for Gouraud shading.
- - `O`, `P` for Phong shading.
-
 ## &#x2B50; Tools and Technologies
 * Programming Language: C++
 * Graphics Library: OpenGL 3.3
@@ -63,7 +43,7 @@ The 3D Model City is a groundbreaking simulation that showcases the power of mod
 
 ## &#x2B50; Pages
 
-* [Project Demonstration](https://github.com/)
+* [Project Demonstration](https://github.com/Ehsanul-karim/OPENGL_GRAPHICS/wiki/Project-Demonstration)
 * [Video Demonstration](https://github.com/)
 * [Implementation Details](https://github.com/)
 
